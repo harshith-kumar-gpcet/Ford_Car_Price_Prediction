@@ -1,4 +1,4 @@
-# Ford Car Price Prediction — Improved Version
+# Ford Car Price Prediction 
 
 A clean, end-to-end machine learning project that predicts the price of a Ford car from its characteristics (model, year, transmission, mileage, fuel type, tax, mpg, and engine size).
 
